@@ -1,1 +1,16 @@
-# attendance-check-releases
+# 다 왔니 다운로드
+
+출결 기록 앱 **다 왔니**의 설치 파일 전용 공개 저장소입니다.
+
+## 설치 파일
+
+- [Android 0.2.63 APK 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/android-v0.2.63/DaWatni-0.2.63.apk)
+- [Windows 1.0.0-beta.46 전체 설치 EXE 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-v1.0.0-beta.46/DaWatni-1.0.0-beta.46.exe)
+
+Android 14 이상, Windows 10/11 64비트에서 사용합니다. 무료 이용 버전입니다.
+
+휴대폰에서 먼저 설정을 마친 뒤, PC에서 같은 Google 계정으로 로그인하고 휴대폰의 설정 → 계정 → PC 연결에서 승인해 주세요.
+
+APK는 서명 완료 파일입니다. PC 파일은 실행에 필요한 런타임이 포함된 처음 설치용 전체 설치 파일입니다. 기존 Next 설치가 있는 PC에서는 기존 사용자용 업데이트를 사용해 주세요.
+
+프로그램 개발 소스와 서명키는 이 저장소에 포함하지 않습니다.
