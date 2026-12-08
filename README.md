@@ -4,7 +4,7 @@
 
 ## 설치 파일
 
-- [Android 0.2.63 APK 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/android-v0.2.63/DaWatni-0.2.63.apk)
+- [Android 1.0.0 APK 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/android-v1.0.0/DaWatni-1.0.0.apk)
 - [Windows 1.0.0 전체 설치 EXE 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-v1.0.0/DaWatni-1.0.0.exe)
 
 - [기존 PC beta42~49 사용자용 1.0.0 업데이트 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-update-v1.0.0/DaWatni-1.0.0.exe)
@@ -23,4 +23,4 @@ PC beta48은 QR 연결 화면 상단 배경을 통일했습니다.
 
 PC beta49는 연결 번호 만료 후 QR 새로고침을 누를 수 없던 문제를 수정했습니다.
 
-PC 1.0.0은 정식 배포 버전입니다. Android 1.0.0은 서명 준비 중이며 공개 APK는 현재0.2.63입니다.
+휴대폰과 PC 모두 1.0.0 정식 배포 버전입니다.
