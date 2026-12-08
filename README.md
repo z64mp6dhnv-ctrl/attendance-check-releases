@@ -5,9 +5,9 @@
 ## 설치 파일
 
 - [Android 0.2.63 APK 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/android-v0.2.63/DaWatni-0.2.63.apk)
-- [Windows 1.0.0-beta.48 전체 설치 EXE 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-v1.0.0-beta.48/DaWatni-1.0.0-beta.48.exe)
+- [Windows 1.0.0-beta.49 전체 설치 EXE 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-v1.0.0-beta.49/DaWatni-1.0.0-beta.49.exe)
 
-- [기존 PC beta42~47 사용자용 beta48 업데이트 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-update-v1.0.0-beta.48/DaWatni-1.0.0-beta.48.exe)
+- [기존 PC beta42~48 사용자용 beta49 업데이트 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-update-v1.0.0-beta.49/DaWatni-1.0.0-beta.49.exe)
 
 Android 14 이상, Windows 10/11 64비트에서 사용합니다. 무료 이용 버전입니다.
 
@@ -20,3 +20,5 @@ APK는 서명 완료 파일입니다. PC 파일은 실행에 필요한 런타임
 PC beta47부터 연결을 해제하면 휴대폰 연결 초기 화면으로 돌아갑니다. 기록과 비밀번호는 보존하며, 휴대폰에서 다시 승인하면 이어서 사용할 수 있습니다.
 
 PC beta48은 QR 연결 화면 상단 배경을 통일했습니다.
+
+PC beta49는 연결 번호 만료 후 QR 새로고침을 누를 수 없던 문제를 수정했습니다.
