@@ -5,7 +5,9 @@
 ## 설치 파일
 
 - [Android 0.2.63 APK 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/android-v0.2.63/DaWatni-0.2.63.apk)
-- [Windows 1.0.0-beta.46 전체 설치 EXE 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-v1.0.0-beta.46/DaWatni-1.0.0-beta.46.exe)
+- [Windows 1.0.0-beta.47 전체 설치 EXE 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-v1.0.0-beta.47/DaWatni-1.0.0-beta.47.exe)
+
+- [기존 PC beta42~46 사용자용 beta47 업데이트 다운로드](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-update-v1.0.0-beta.47/DaWatni-1.0.0-beta.47.exe)
 
 Android 14 이상, Windows 10/11 64비트에서 사용합니다. 무료 이용 버전입니다.
 
@@ -14,3 +16,5 @@ Android 14 이상, Windows 10/11 64비트에서 사용합니다. 무료 이용 �
 APK는 서명 완료 파일입니다. PC 파일은 실행에 필요한 런타임이 포함된 처음 설치용 전체 설치 파일입니다. 기존 Next 설치가 있는 PC에서는 기존 사용자용 업데이트를 사용해 주세요.
 
 프로그램 개발 소스와 서명키는 이 저장소에 포함하지 않습니다.
+
+PC beta47부터 연결을 해제하면 휴대폰 연결 초기 화면으로 돌아갑니다. 기록과 비밀번호는 보존하며, 휴대폰에서 다시 승인하면 이어서 사용할 수 있습니다.
