@@ -1,0 +1,26 @@
+name: Publish verified Android 1.0.0
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify signed APK bytes
+        shell: python
+        run: |
+          from pathlib import Path
+          import hashlib
+          data=Path('staging/DaWatni-1.0.0.apk').read_bytes()
+          assert len(data)==20021747
+          assert hashlib.sha256(data).hexdigest()=='33ffe9a76b9ba60db5a559569124476a4a227a06167c9b21226a7470c405824b'
+      - name: Publish signed APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create android-v1.0.0 --draft --target f90c41636796c759f3b3c1bd89f47cd501300f14 --title '다 왔니 Android 1.0.0' --notes-file staging/android-notes.md
+          gh release upload android-v1.0.0 staging/DaWatni-1.0.0.apk
+          gh release edit android-v1.0.0 --draft=false --latest=false
