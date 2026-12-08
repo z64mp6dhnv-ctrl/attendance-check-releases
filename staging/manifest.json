@@ -1,0 +1,66 @@
+{
+  "parts": [
+    {
+      "file": "full.000.bin",
+      "bytes": 9437184,
+      "sha256": "cb12139f738ea6485b22cb662bd463cdb0fd434e97e6cb54b131456ddb7639a6"
+    },
+    {
+      "file": "full.001.bin",
+      "bytes": 9437184,
+      "sha256": "c1b221753dc704a354b387e09d7f54c85b361fa74792c0e5df79a181abe84132"
+    },
+    {
+      "file": "full.002.bin",
+      "bytes": 9437184,
+      "sha256": "3be17202c3f342c41c35451e98e5f8e8d47360e49f516522b916e290d0334f59"
+    },
+    {
+      "file": "full.003.bin",
+      "bytes": 9437184,
+      "sha256": "50ab91f6d43d483d45424c5404e37e0f9c59d3a3615a57284c2fff9e12dbc46d"
+    },
+    {
+      "file": "full.004.bin",
+      "bytes": 9437184,
+      "sha256": "e6395902af925a39d9b03cdf8b8c18fc89685dbbe8406ab4cd15cbcd2a49fec4"
+    },
+    {
+      "file": "full.005.bin",
+      "bytes": 9437184,
+      "sha256": "05fcd11161ff8a7536a618e517c9414bda80396fceb1dabff323f073e2ff4b74"
+    },
+    {
+      "file": "full.006.bin",
+      "bytes": 9437184,
+      "sha256": "da4d04a38dc680520d5ed2614220df2269e6cf8260729e0974512e4357ff37b9"
+    },
+    {
+      "file": "full.007.bin",
+      "bytes": 9437184,
+      "sha256": "6cc0ca4df9cd083be1fc7c7f1c632b54acd1636572815ab391f36d0001cc901d"
+    },
+    {
+      "file": "full.008.bin",
+      "bytes": 9437184,
+      "sha256": "8635ed4e204357c690472ee7e265deac995eb75ede8324bf2f34ea193a065c9a"
+    },
+    {
+      "file": "full.009.bin",
+      "bytes": 9437184,
+      "sha256": "b598dfc30de00dc999a92e1e875c4539ddb32358b65a3f1966dccec0e0c9a5b7"
+    },
+    {
+      "file": "full.010.bin",
+      "bytes": 9437184,
+      "sha256": "3d7e803f7d776ee94e43c1d309e847c0c70718f1faa3f7c7eabacabe9f85c8d9"
+    },
+    {
+      "file": "full.011.bin",
+      "bytes": 5778077,
+      "sha256": "68ed2ea12ff2cd9d504a546603d891cb43d5055653688868266aa96d19462af0"
+    }
+  ],
+  "full_sha256": "2446e224194b5e575c56f9df077192737fe423959020ee4f77f887a443bab4d2",
+  "update_sha256": "568b57e10f97c96ea6861490fc245dc72551786a379064b50d69cf15328c7311"
+}
