@@ -6,4 +6,6 @@
 
 @media(max-width:600px){.header nav{flex-wrap:wrap}}
 
-.contact a.report-contact-button{font-size:16px;color:var(--ink);text-decoration:none;overflow-wrap:normal;margin-top:8px}
+.contact a.report-contact-button{font-size:16px;color:var(--ink);text-decoration:none;overflow-wrap:normal;margin-top:24px}
+
+.contact a.report-contact-button:hover,.contact a.report-contact-button:focus,.contact a.report-contact-button:active,.contact a.report-contact-button:visited{text-decoration:none}
