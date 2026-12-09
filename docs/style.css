@@ -5,3 +5,5 @@
 .policy{max-width:860px;margin:0 auto;padding:44px 24px 80px;line-height:1.85;overflow-wrap:anywhere}.policy h1{font-size:2rem;margin:22px 0}.policy h2{font-size:1.25rem;margin:36px 0 10px}.policy p,.policy li{font-size:1rem}.policy ul{padding-left:24px}.policy a{color:#695132;text-decoration:underline}.policy .notice{padding:18px;background:#fff6cb;border-radius:14px}.policy footer{margin-top:48px;border-top:1px solid #ddd;padding-top:20px}footer a{color:inherit;text-underline-offset:4px}
 
 @media(max-width:600px){.header nav{flex-wrap:wrap}}
+
+.contact a.report-contact-button{font-size:16px;color:var(--ink);text-decoration:none;overflow-wrap:normal;margin-top:8px}
