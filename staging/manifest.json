@@ -1,0 +1,76 @@
+{
+  "parts": [
+    {
+      "file": "full.part01",
+      "bytes": 8388608,
+      "sha256": "4805eec36e96767e5e46f25f557e96617e62320c7031e46a437a14a2108d2bcd"
+    },
+    {
+      "file": "full.part02",
+      "bytes": 8388608,
+      "sha256": "4bb1fc5e03d3295c28fa6ef90479bf045d82237511db34f2546c5acbd959555a"
+    },
+    {
+      "file": "full.part03",
+      "bytes": 8388608,
+      "sha256": "c70f3052d22b5a2571741056c5f2adaafacba33946ccdc60433a9073ab70fce5"
+    },
+    {
+      "file": "full.part04",
+      "bytes": 8388608,
+      "sha256": "1cbf4490c223408251edda8196787853176c1f045da7721b70875d13854a56f0"
+    },
+    {
+      "file": "full.part05",
+      "bytes": 8388608,
+      "sha256": "bfaa869e2f93822ec949f63e874c57cd98da8f4883edead27496f70c14f64ad3"
+    },
+    {
+      "file": "full.part06",
+      "bytes": 8388608,
+      "sha256": "b82fe36a9d5405f936e81b131c0bd2304e8f900f88dd6311fd6b1d481f4f4f7a"
+    },
+    {
+      "file": "full.part07",
+      "bytes": 8388608,
+      "sha256": "52774e815ff16931b305d51f6e19a4af983ba6108e6a82e995f9a8e8a1a29427"
+    },
+    {
+      "file": "full.part08",
+      "bytes": 8388608,
+      "sha256": "4a6901eca556b63b63c7ef84aa65648780e2f640f9e1569057f118b48c95beae"
+    },
+    {
+      "file": "full.part09",
+      "bytes": 8388608,
+      "sha256": "1bcb64fb8166ae3534d084a731398cf45fde21c62e053270594db3c45e61681a"
+    },
+    {
+      "file": "full.part10",
+      "bytes": 8388608,
+      "sha256": "8f3bfc3b8f8e1e394faff9a15e05caad153dff1700295592c516f4cb0c7124f9"
+    },
+    {
+      "file": "full.part11",
+      "bytes": 8388608,
+      "sha256": "7e468fc50274a4970670374ee8e3e954eb27afeed9f46e96d8661c791c8fdd51"
+    },
+    {
+      "file": "full.part12",
+      "bytes": 8388608,
+      "sha256": "160c197fe55eb8cb57ff6ea67ad64b58dc1c92385ec3309a80f6e7073775e8d3"
+    },
+    {
+      "file": "full.part13",
+      "bytes": 8388608,
+      "sha256": "d3b577f34dc5753c42faa62c9457d730ee68941c77693cf3c2c150ad563c6ff2"
+    },
+    {
+      "file": "full.part14",
+      "bytes": 524140,
+      "sha256": "76b443d926f60276c8bbf20d0a46f97141a32ae4719e3ac9ad6320c92b7cd065"
+    }
+  ],
+  "full_sha256": "17be1759919a0f9829028132f390a7cda11908a7c0a31d70e41e0f037a8e3431",
+  "update_sha256": "28ad34e50b584bc4c207b1795066f38855f556c44a706a83eff79911fa77a144"
+}
