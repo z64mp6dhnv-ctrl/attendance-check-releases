@@ -25,6 +25,6 @@ PC beta49는 연결 번호 만료 후 QR 새로고침을 누를 수 없던 문�
 
 휴대폰은 1.0.4, PC는 1.0.0 정식 배포 버전입니다.
 
-- [기존 PC 1.0.0 사용자용 1.0.1 업데이트](https://github.com/z64mp6dhnv-ctrl/attendance-check-releases/releases/download/windows-update-v1.0.1/DaWatni-1.0.1.exe)
+- [기존 PC 1.0.0 사용자용 1.0.1 업데이트](https://raw.githubusercontent.com/z64mp6dhnv-ctrl/attendance-check-releases/8986e4b41dca66d02b34d7c593aef8b9edce75ef/downloads/windows-update-v1.0.1/DaWatni-1.0.1.exe)
 
 1.0.1: 휴대폰 먼저 설치할 수 있는 QR 안내와 인앱 업데이트 확인을 추가했습니다.
